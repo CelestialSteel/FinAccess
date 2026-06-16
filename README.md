@@ -58,6 +58,3 @@ We iterated from interpretable structural baselines to highly performant non-lin
 2.  **Lowering Institutional Bank Entry Barriers:** Given that "Affordability" tracks heavily as an exclusion barrier in `barriers_bank`, financial institutions should eliminate account maintenance penalties and scale low-tier smartphone-driven digital banking.
 
 ---
-
-
-    └── barriers_bank_analysis.png
